@@ -34,6 +34,7 @@
 |:---:|:---:|:---:|
 | **𝐇𝐞𝐫𝐨𝐤𝐮** | [![Deploy](https://img.shields.io/badge/Deploy%20On%20Heroku-black?style=for-the-badge&logo=heroku)](https://dashboard.heroku.com/new?template=https://github.com/NoxxOP/ShrutiMusic) | 𝐎𝐧𝐞-𝐂𝐥𝐢𝐜𝐤 𝐃𝐞𝐩𝐥𝐨𝐲 |
 | **𝐑𝐞𝐧𝐝𝐞𝐫** | [![Deploy](https://img.shields.io/badge/Deploy%20On%20Render-black?style=for-the-badge&logo=render)](https://render.com/deploy?repo=https://github.com/NoxxOP/ShrutiMusic) | 𝟏𝟎𝟎% 𝐅𝐫𝐞𝐞 |
+| **𝐑𝐚𝐢𝐥𝐰𝐚𝐲** | [![Deploy on Railway](https://img.shields.io/badge/Deploy%20On%20Railway-black?style=for-the-badge&logo=railway)](https://railway.app/new/template) | 𝐖𝐨𝐫𝐤𝐞𝐫 𝐃𝐞𝐩𝐥𝐨𝐲 |
 | **𝐒𝐢𝐦𝐩𝐥𝐞 𝐁𝐨𝐭** | [![View](https://img.shields.io/badge/Simple%20Bot-black?style=for-the-badge&logo=github)](https://github.com/NoxxOP/ShrutixMusic) | 𝐋𝐢𝐠𝐡𝐭𝐰𝐞𝐢𝐠𝐡𝐭 |
 
 </div>
@@ -236,6 +237,24 @@ bash start
 
 ---
 
+
+<details>
+<summary><b>🚄 𝐑𝐚𝐢𝐥𝐰𝐚𝐲 𝐃𝐞𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭 (𝐂𝐥𝐢𝐜𝐤 𝐭𝐨 𝐄𝐱𝐩𝐚𝐧𝐝)</b></summary>
+
+<br>
+
+### **𝐒𝐭𝐞𝐩𝐬:**
+
+1. Fork this repository and create a new Railway project from your GitHub repo.
+2. Railway will use the included `railway.json` + `Dockerfile` automatically.
+3. In Railway service settings, keep networking private (this is a worker bot, not a web app).
+4. Add all required environment variables from `.env.example` in Railway Variables tab.
+5. Deploy and check logs from Railway dashboard.
+
+</details>
+
+---
+
 <details>
 <summary><b>🔄 𝐒𝐞𝐬𝐬𝐢𝐨𝐧 𝐒𝐭𝐫𝐢𝐧𝐠 𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐨𝐫 (𝐂𝐥𝐢𝐜𝐤 𝐭𝐨 𝐄𝐱𝐩𝐚𝐧𝐝)</b></summary>
 
@@ -269,6 +288,7 @@ bash start
 | No sound in VC | Ensure FFmpeg is properly installed |
 | Can't join voice chat | Make bot admin with VC permissions |
 | API issues | Double check `API_ID` and `API_HASH` |
+| Mongo DNS error | Use valid Atlas URI from Connect -> Drivers (`cluster*.mongodb.net`) |
 | Slow response | Check internet connection and server resources |
 
 </details>
